@@ -1,0 +1,12 @@
+# Virtual environment
+mvenv/
+
+# Django / Python
+__pycache__/
+*.pyc
+
+# Database (optional – usually ignored)
+db.sqlite3
+
+# Media (optional, depends on project)
+media/
